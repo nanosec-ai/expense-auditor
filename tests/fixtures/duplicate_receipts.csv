@@ -1,0 +1,8 @@
+id,date,vendor,description,amount,category
+1,2024-01-15,Delta Airlines,Flight SFO to NYC,387.50,Travel
+2,2024-01-15,Delta Airlines,Flight SFO to NYC,387.50,Travel
+3,2024-01-16,Uber,Ride to office,24.50,Travel
+4,2024-01-17,Marriott,Hotel stay,199.00,Travel
+5,2024-01-17,Marriott Hotels,Hotel stay - NYC,199.00,Travel
+6,2024-01-18,Starbucks,Coffee,5.75,Meals
+7,2024-01-18,Starbucks,Coffee meeting,5.75,Meals

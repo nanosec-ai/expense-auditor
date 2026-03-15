@@ -1,0 +1,8 @@
+id,date,vendor,description,amount,category
+1,2024-01-15,TechCorp Solutions,Consulting - Phase 1,495.00,Professional Services
+2,2024-01-15,TechCorp Solutions,Consulting - Phase 2,495.00,Professional Services
+3,2024-01-16,TechCorp Solutions,Consulting - Phase 3,490.00,Professional Services
+4,2024-01-16,TechCorp Solutions,Consulting - Phase 4,498.00,Professional Services
+5,2024-01-17,TechCorp Solutions,Consulting - Phase 5,499.00,Professional Services
+6,2024-01-10,Uber,Ride to airport,45.00,Travel
+7,2024-01-11,Southwest Airlines,Flight to Denver,275.00,Travel

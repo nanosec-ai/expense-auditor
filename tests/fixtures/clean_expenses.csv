@@ -1,0 +1,7 @@
+id,date,vendor,description,amount,category
+1,2024-01-15,Delta Airlines,Flight SFO to NYC,387.50,Travel
+2,2024-01-15,Hilton Hotels,Hotel 2 nights NYC,298.00,Travel
+3,2024-01-16,Uber,Ride to client office,24.50,Travel
+4,2024-01-16,Chipotle,Team lunch (3 people),42.75,Meals
+5,2024-01-17,AWS,Monthly cloud hosting,1250.00,Software
+6,2024-01-18,WeWork,Meeting room rental,85.00,Professional Services

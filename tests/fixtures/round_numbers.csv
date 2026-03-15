@@ -1,0 +1,7 @@
+id,date,vendor,description,amount,category
+1,2024-01-10,Office Depot,Office supplies,100.00,Equipment
+2,2024-01-12,Best Buy,Computer accessories,200.00,Equipment
+3,2024-01-14,Amazon,Team equipment,500.00,Equipment
+4,2024-01-16,Staples,Printer supplies,300.00,Equipment
+5,2024-01-18,Target,Office decor,100.00,Equipment
+6,2024-01-20,Walmart,Miscellaneous,400.00,Equipment
